@@ -13,6 +13,9 @@ turbulence — with a lit instrument panel (attitude, airspeed, altimeter),
 altitude / speed / heading HUD, compass tape, minimap, objective marker,
 synthesised engine and wind audio, and a star-rated debrief after every sortie.
 
+Tip: ease the throttle back before the final approach — the lit runway at
+Ember Home rewards a slow, flat arrival over a fast, bouncy one.
+
 ## Controls
 
 - **W/S or ↑/↓** pitch · **A/D or ←/→** bank · **SHIFT/CTRL** throttle
